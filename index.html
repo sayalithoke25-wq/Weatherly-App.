@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weatherly — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="home-bg">
+  <header>
+    <nav class="topnav">
+      <h1 class="logo">🌦 Weatherly</h1>
+      <ul class="navlinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="forecast.html">5-Day Forecast</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero fade-in">
+      <h2>Your Weather, Your Way</h2>
+      <p class="subtitle">Real-time weather, animated themes, and forecasts — smart, fast, beautiful.</p>
+
+      <div class="cta">
+        <a class="btn" href="weather.html">☀️ Check Weather</a>
+        <button class="btn loc-btn" onclick="getLocationWeather()">📍 Use My Location</button>
+      </div>
+
+      <div class="features">
+        <div class="card float">
+          <h3>🌍 Location-based</h3>
+          <p>Instant local weather via GPS.</p>
+        </div>
+        <div class="card float">
+          <h3>🎨 Animated Themes</h3>
+          <p>Dynamic effects for sun, rain, clouds & snow.</p>
+        </div>
+        <div class="card float">
+          <h3>📊 Trend Graph</h3>
+          <p>See temperature changes over 5 days.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Weatherly — Powered by OpenWeatherMap</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

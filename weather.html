@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weatherly — Weather</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="weather-bg">
+  <header>
+    <nav class="topnav">
+      <h1 class="logo">🌦 Weatherly</h1>
+      <ul class="navlinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="weather.html" class="active">Weather</a></li>
+        <li><a href="forecast.html">5-Day Forecast</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="weather fade-in">
+      <h2>Check Current Weather</h2>
+      <input type="text" id="cityInput" placeholder="Enter city..." />
+      <button class="btn" onclick="getWeather()">🔍 Search</button>
+      <button class="btn voice-btn" onclick="startVoiceSearch()">🎤 Speak</button>
+      <div id="weatherResult" class="card float"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Weatherly — Powered by OpenWeatherMap</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
